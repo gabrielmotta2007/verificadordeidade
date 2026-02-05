@@ -1,4 +1,4 @@
-@import url('https://fonts.googLeapis.com/css2?family=Poppins:wgth@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wgth@400;600&display=swap');
 
 :root{
     --cor-fundo: #f4f7f9;
@@ -6,14 +6,14 @@
     --cor-primaria: #007bff;
     --cor-texto-principal: #333;
     --cor-texto-secundario: #6c757d;
-    --cor-borda:#dee2ee;
+    --cor-borda: #dee2ee;
     --font-principal: 'Poppins', sans-setif;
 }
 
 body{
     background-color: var(--cor-fundo);
     color: var (--cor-texto-principal);
-    font-family: var (--font-principal);
+    font-family: var(--font-principal);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -38,9 +38,9 @@ body{
     padding: 40px;
     background: var(--cor-container);
     border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
     text-align: center;
-    border: 1px solid var(--cor-borda)
+    border: 1px solid var(--cor-borda);
 }
 
 h1{
@@ -66,8 +66,6 @@ input, button{
     transition: all 0.3s ease;
 }
 
-
-
 input:focus{
     outline: none;
     border-color: var(--cor-primaria);
@@ -83,7 +81,7 @@ button{
 }
 
 button:hover{
-    opacity: 0.85;
+    opacity: 0.70;
 }
 
 #resultado{
